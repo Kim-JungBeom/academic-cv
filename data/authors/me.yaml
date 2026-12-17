@@ -8,8 +8,9 @@ name:
   alternate: '김정범'
 role: Ph.D. Student
 bio: |
-  Jung-Beom Kim is a Ph.D. student in AI-IoT Service at the Graduate School
-  of Information, Yonsei University, and a member of the DAILY Lab.
+  - Ph.D. Student, AI-IoT Service, Graduate School of Information, Yonsei University
+  - DAILY Lab (Advisor: Prof. Woongsup Lee)
+  - Focus: Multi-view vision, cooperative perception, ISAC
 
 affiliations:
   - name: Yonsei University
@@ -27,12 +28,7 @@ links:
     url: https://github.com/Kim-JungBeom
 
 interests:
-  - Multi-View Vision for Wireless Sensing
+  - Multi-View Vision & Applications
   - Cooperative Perception
   - Integrated Sensing and Communication (ISAC)
-  - 3GPP-Driven Systems
   - Wireless Communication
-
-education:
-  - degree: Ph.D. in AI-IoT Service (in progress)
-    institution: Graduate School of Information, Yonsei University
