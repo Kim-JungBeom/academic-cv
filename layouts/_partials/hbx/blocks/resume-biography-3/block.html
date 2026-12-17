@@ -427,7 +427,7 @@
             {{ end }}
             <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white tracking-tight">{{ $education_heading | markdownify }}</h3>
           </div>
-          <div class="relative flex flex-col gap-6" style="padding-left:2.5rem;">
+          <div class="relative flex flex-col" style="padding-left:2.5rem;gap:0.6rem;">
             <div aria-hidden="true" class="bg-primary-500" style="position:absolute;left:0.85rem;top:0.5rem;bottom:0.5rem;width:4px;border-radius:9999px;opacity:0.45;"></div>
             {{ range $education }}
             {{ if reflect.IsMap . }}
@@ -447,24 +447,18 @@
             {{ if eq (printf "%T" $iconRaw) "string" }}
               {{ $icon = $iconRaw }}
             {{ end }}
-            <div class="relative"><span aria-hidden="true" class="bg-primary-500" style="position:absolute;left:-2.15rem;top:1.9rem;width:16px;height:16px;border-radius:9999px;box-shadow:0 0 0 4px rgba(255,255,255,0.9);"></span>
-            <div class="group h-full flex flex-col bg-gradient-to-br from-white/90 to-primary-50/30 dark:from-gray-800/90 dark:to-primary-900/20 rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-transparent hover:border-primary-200 dark:hover:border-primary-800 backdrop-blur-md">
+            <div class="relative"><span aria-hidden="true" class="bg-primary-500" style="position:absolute;left:-2.15rem;top:1.05rem;width:14px;height:14px;border-radius:9999px;box-shadow:0 0 0 4px rgba(255,255,255,0.9);"></span>
+            <div style="padding:0.6rem 1rem;" class="group h-full flex flex-col bg-gradient-to-br from-white/90 to-primary-50/30 dark:from-gray-800/90 dark:to-primary-900/20 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 border border-transparent hover:border-primary-200 dark:hover:border-primary-800 backdrop-blur-md">
               <div class="flex gap-4">
-                <div class="flex-shrink-0 w-12 h-12 bg-white dark:bg-gray-800 ring-1 ring-gray-200 dark:ring-gray-700 rounded-full flex items-center justify-center shadow-md">
-                  {{ if $icon }}
-                    {{ partial "functions/get_icon" (dict "name" $icon "attributes" "class='w-6 h-6 text-primary-600 dark:text-primary-400'") }}
-                  {{ else }}
-                    {{ partial "functions/get_icon" (dict "name" "academic-cap" "attributes" "class='w-6 h-6 text-primary-600 dark:text-primary-400'") }}
-                  {{ end }}
-                </div>
+                
                 <div class="flex-1 flex-grow">
                   {{ if $degree }}
-                  <p class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                  <p class="text-lg font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
                     {{ $degree }}
                   </p>
                   {{ end }}
                   {{ if $year }}
-                    <p class="text-gray-500 dark:text-gray-400 text-sm mt-2">{{ $year }}</p>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm">{{ $year }}</p>
                   {{ else if $start }}
                     <p class="text-gray-500 dark:text-gray-400 text-sm mt-2">
                       {{ $start }}
@@ -472,7 +466,7 @@
                     </p>
                   {{ end }}
                   {{ if $institution }}
-                    <p class="text-gray-700 dark:text-gray-300 text-base">{{ $institution }}</p>
+                    <p class="text-gray-700 dark:text-gray-300 text-sm">{{ $institution }}</p>
                   {{ end }}
                 </div>
               </div>
