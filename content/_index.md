@@ -33,4 +33,10 @@ sections:
         exclude_featured: false
     design:
       view: citation
+  - block: markdown
+    id: code
+    content:
+      title: Code & Data
+      text: |
+        Code, models and datasets are shared on GitHub: [github.com/Kim-JungBeom](https://github.com/Kim-JungBeom)
 ---
