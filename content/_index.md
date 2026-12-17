@@ -10,7 +10,7 @@ sections:
       username: me
       text: ''
       headings:
-        about: ''
+        about: 'Profile'
         education: 'Experience'
         interests: ''
     design:
@@ -38,5 +38,6 @@ sections:
     content:
       title: Code & Data
       text: |
-        Code, models and datasets are shared on GitHub: [github.com/Kim-JungBeom](https://github.com/Kim-JungBeom)
+        - **[distributed-multi-view-rssi-estimation](https://github.com/Kim-JungBeom/distributed-multi-view-rssi-estimation)**: Official implementation of "Distributed Multi-View Vision-Only RSSI Estimation"
+        - **[esp32-csi-raspi-cam-sync-collector](https://github.com/Kim-JungBeom/esp32-csi-raspi-cam-sync-collector)**: Synchronized CSI/RSSI and Raspberry Pi RGB camera data collector using ESP32 and Raspberry Pi
 ---
