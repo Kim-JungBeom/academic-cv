@@ -5,3 +5,6 @@ main:
   - name: Papers
     url: /#papers
     weight: 11
+  - name: Code & Data
+    url: /#code
+    weight: 12
