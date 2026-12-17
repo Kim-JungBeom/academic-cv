@@ -32,12 +32,12 @@ interests:
   - Wireless Communication
 
 education:
-  - degree: B.S. in Electronic Engineering
-    institution: Kyonggi University
-    year: "Mar. 2018 – Feb. 2024"
-  - degree: M.S. in Nanoelectronics Convergence Engineering
-    institution: "Kyonggi University (I2COINS Lab, Advisor: Prof. Sang-Won Choi)"
-    year: "Mar. 2024 – Feb. 2026"
   - degree: Ph.D. in AI-IoT Service
     institution: "Graduate School of Information, Yonsei University (DAILY Lab, Advisor: Prof. Woongsup Lee)"
     year: "Mar. 2026 – Ongoing"
+  - degree: M.S. in Nanoelectronics Convergence Engineering
+    institution: "Kyonggi University (I2COINS Lab, Advisor: Prof. Sang-Won Choi)"
+    year: "Mar. 2024 – Feb. 2026"
+  - degree: B.S. in Electronic Engineering
+    institution: Kyonggi University
+    year: "Mar. 2018 – Feb. 2024"
