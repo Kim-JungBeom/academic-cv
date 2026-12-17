@@ -42,7 +42,7 @@ sections:
 
         Official implementation of "Distributed Multi-View Vision-Only RSSI Estimation" (arXiv:2604.26738).
 
-        `Jupyter Notebook` · `MIT License` · [Code](https://github.com/Kim-JungBeom/distributed-multi-view-rssi-estimation) · [Paper](https://arxiv.org/abs/2604.26738)
+        Jupyter Notebook · MIT License · [Code](https://github.com/Kim-JungBeom/distributed-multi-view-rssi-estimation) · [Paper](https://arxiv.org/abs/2604.26738)
 
         ---
 
@@ -50,5 +50,5 @@ sections:
 
         Synchronized CSI/RSSI and Raspberry Pi RGB camera data collector using ESP32 and Raspberry Pi.
 
-        `C` · `MIT License` · [Code](https://github.com/Kim-JungBeom/esp32-csi-raspi-cam-sync-collector)
+        C · MIT License · [Code](https://github.com/Kim-JungBeom/esp32-csi-raspi-cam-sync-collector)
 ---
