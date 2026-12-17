@@ -11,7 +11,7 @@ sections:
       text: ''
       headings:
         about: ''
-        education: ''
+        education: 'Experience'
         interests: ''
     design:
       background:
