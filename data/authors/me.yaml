@@ -8,9 +8,7 @@ name:
   alternate: '김정범'
 role: Ph.D. Student
 bio: |
-  - Ph.D. Student, AI-IoT Service, Graduate School of Information, Yonsei University
-  - DAILY Lab (Advisor: Prof. Woongsup Lee)
-  - Focus: Multi-view vision, cooperative perception, ISAC
+  Ph.D. Student, AI-IoT Service, Graduate School of Information, Yonsei University, DAILY Lab (Advisor: Prof. Woongsup Lee)
 
 affiliations:
   - name: Yonsei University
@@ -34,21 +32,12 @@ interests:
   - Wireless Communication
 
 education:
-  - degree: Ph.D. in AI-IoT Service
-    institution: Graduate School of Information, Yonsei University
-    start: 2026-03-01
-    summary: |
-      DAILY Lab, Advisor: Prof. Woongsup Lee
-  - degree: M.S. in Nanoelectronics Convergence Engineering
-    institution: Kyonggi University
-    start: 2024-03-01
-    end: 2026-02-28
-    summary: |
-      I2COINS Lab (Intelligent Communications & Intelligent Information System Lab), Advisor: Prof. Sang-Won Choi  
-      Coursework: Machine Learning and Applications, Communication Systems, Linear Algebra, Advanced Mobile Communications 1, Special Topics in Communication Engineering, Microwave Communication, Probability and Statistical Theory
   - degree: B.S. in Electronic Engineering
     institution: Kyonggi University
-    start: 2018-03-01
-    end: 2024-02-29
-    summary: |
-      Coursework: Probability and Random Processes, Digital Signal Processing, Communication Engineering, Linear Control Design, Digital Communication, Signal Analysis, Electronic Programming, Communication Network, Microwave Engineering
+    year: "Mar. 2018 – Feb. 2024"
+  - degree: M.S. in Nanoelectronics Convergence Engineering
+    institution: "Kyonggi University (I2COINS Lab, Advisor: Prof. Sang-Won Choi)"
+    year: "Mar. 2024 – Feb. 2026"
+  - degree: Ph.D. in AI-IoT Service
+    institution: "Graduate School of Information, Yonsei University (DAILY Lab, Advisor: Prof. Woongsup Lee)"
+    year: "Mar. 2026 – Ongoing"
